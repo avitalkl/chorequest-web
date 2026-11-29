@@ -215,7 +215,7 @@
 const SB_URL='https://glcdftegvtnxvjqssmat.supabase.co',SB_KEY='sb_publishable_ku9qVFPspoVuliLJy4Pglg_-td_8a2G';
 const sb=supabase.createClient(SB_URL,SB_KEY,{auth:{storageKey:'chorequest-kid-auth',persistSession:true,autoRefreshToken:true}});
 const T = {
-  en:{title:'ChoreQuest',hello:n=>`Good day, ${n}! Finish your quests to earn coins.`,tasks:'Quests',me:'Me',nameHint:'Tap the name to change it',gm:{critters:['Tap the critters!','Tap the little friends as they pop up. 30 seconds, each one is a bonus coin!'],simon:['Copy the song!','Watch the colors, then repeat them. Every round is bonus coins!'],count:['How many?','Count and tap the right number. 40 seconds, each answer is 2 bonus coins!'],memory:['Match the pairs!','Find all pairs in 60 seconds. The faster you are, the bigger the bonus!'],bubbles:['Pop the bubbles!','Pop as many as you can in 30 seconds. Each one is a bonus coin!'],queens:['Color Queens','Put one 👑 in every row, column and color. No two crowns can touch! Each puzzle is 5 bonus coins.'],tennis:['Tennis','Slide your racket and hit the ball back. Score like tennis: 15, 30, 40, game!'],bounce:['Trampoline','Tap when the ring glows to bounce higher. At the top, tap again for a flip!'],silver:['Silverware sort','Drag or tap each utensil into its drawer slot. A wrong slot just bounces back!'],brush:['Sparkle brush','Tap or swipe the sparkles on the teeth. You cannot lose!'],scramble:['Word scramble','Tap the letters in the right order to spell the word. Each word is 2 bonus coins!'],slide:['Slide puzzle','Slide the tiles into order, 1 to 8. Each puzzle is 10 bonus coins!'],reflex:['Color reflex','Tap the COLOR of the letters, not the word! 30 seconds, each one is a bonus coin!'],birds:['Catch the birds','Slide the net up and down to catch the birds and leaves flying by. 30 seconds, each one is a bonus coin!'],stars:['Catch the stars!','Slide the basket to catch stars for 30 seconds. Each one is a bonus coin!']},
+  en:{title:'ChoreQuest',hello:n=>`Good day, ${n}! Finish your quests to earn coins.`,tasks:'Quests',me:'Me',nameHint:'Tap the name to change it',gm:{critters:['Tap the critters!','Tap the little friends as they pop up. 30 seconds, each one is a bonus coin!'],simon:['Copy the song!','Watch the colors, then repeat them. Every round is bonus coins!'],count:['How many?','Count and tap the right number. 40 seconds, each answer is 2 bonus coins!'],memory:['Match the pairs!','Find all pairs in 60 seconds. The faster you are, the bigger the bonus!'],bubbles:['Pop the bubbles!','Pop as many as you can in 30 seconds. Each one is a bonus coin!'],queens:['Color Queens','Put one 👑 in every row, column and color. No two crowns can touch! Each puzzle is 5 bonus coins.'],tennis:['Tennis','Slide your racket and hit the ball back. Score like tennis: 15, 30, 40, game!'],bounce:['Trampoline','Tap when the ring glows to bounce higher. At the top, tap again for a flip!'],silver:['Silverware sort','Drag or tap each utensil into its drawer slot. A wrong slot just bounces back!'],brush:['Sparkle brush','Scrub each dirty spot back and forth until it fades. Clean teeth sparkle. You cannot lose!'],scramble:['Word scramble','Tap the letters in the right order to spell the word. Each word is 2 bonus coins!'],slide:['Slide puzzle','Slide the tiles into order, 1 to 8. Each puzzle is 10 bonus coins!'],reflex:['Color reflex','Tap the COLOR of the letters, not the word! 30 seconds, each one is a bonus coin!'],birds:['Catch the birds','Slide the net up and down to catch the birds and leaves flying by. 30 seconds, each one is a bonus coin!'],stars:['Catch the stars!','Slide the basket to catch stars for 30 seconds. Each one is a bonus coin!']},
     pr:{title:'Connect this device',msg:'Ask a parent to show you the QR code in the Parent app, then scan it with the camera. Or paste the code here.',code:'Paste code',go:'Connect',bad:'That code did not work. Ask a parent for a new one.',err:'Something went wrong. Check the internet and try again.',appr:n=>'Approved! +'+n+' coins',retry:'Try again'},
     pz:{title:'Prizes',hello:'Spend your coins on real prizes!',empty:'No prizes yet. Ask a parent to add some.',wait:'Waiting for a parent',got:'Got it!',ask:n=>'Get this prize for '+n+' coins?',weekN:(a,b)=>a+'/'+b+' this week',weekDone:'Done this week',asked:'Asked! A parent will check.',need:'Not enough coins yet',shop:'Avatar shop',real:'Real prizes',none:'Nothing here yet. Visit the shop!',shopHello:'Buy new looks with your coins!'},
     bonus:n=>`Bonus +${n} coins!`,timeup:'Time is up! Great job!',nice:'You did it!',left:'s',hint:'Tap a quest when you finish it. Tap again to undo.',gtitle:'Match the pairs!',gsub:'Find all pairs in 60 seconds. The faster you are, the bigger the bonus!',
@@ -225,7 +225,7 @@ const T = {
     nm:{'style:short':'Short','style:spiky':'Spiky','style:messy':'Messy','bottom:joggers':'Joggers','hat:cap':'Baseball cap','hat:beanie':'Beanie','style:long':'Long','style:bob':'Bob','style:pigtails':'Pigtails','style:bun':'Bun','style:curly':'Curly','top:tee':'T-shirt','top:tank':'Tank','top:dress':'Dress','top:stripes':'Stripy','top:startee':'Star tee','top:hoodie':'Hoodie','bottom:skirt':'Skirt','bottom:jeans':'Jeans','bottom:shorts':'Shorts','bottom:leggings':'Leggings','bottom:tutu':'Tutu','shoes:pink':'Pink sneakers','shoes:white':'White sneakers','shoes:blue':'Blue sneakers','shoes:redboot':'Red boots','shoes:brownboot':'Brown boots','shoes:gold':'Gold flats','shoes:rbs':'Rainbow sneakers','mouth:smile':'Smile','mouth:grin':'Grin','mouth:laugh':'Laugh','mouth:kitty':'Kitty','face:none':'Plain','face:freckles':'Freckles','face:star':'Star','face:heart':'Heart','face:sparkle':'Sparkle','hat:none':'None','hat:bow':'Bow','hat:band':'Star band','hat:ears':'Cat ears','hat:flower':'Flowers','hat:crown':'Crown','acc:none':'None','acc:glasses':'Glasses','acc:shades':'Shades','acc:necklace':'Necklace','acc:wings':'Wings','bg:bedroom':'Bedroom','bg:living':'Living room','bg:kitchen':'Kitchen','bg:garden':'Garden','bg:night':'Space','bg:beach':'Beach','bg:candy':'Candy land','mouth:smirk':'Smirk','style:buzz':'Buzz cut','shoes:greensneak':'Green sneakers','bg:underwater':'Underwater','shoes:blackboot':'Black boots','hat:tophat':'Top hat','bg:city':'City','hat:snow':'Snow hat','mouth:tongue':'Silly','top:sweatshirt':'Sweatshirt','bottom:cargo':'Cargo pants','style:mohawk':'Mohawk','top:polo':'Polo','shoes:blacksneak':'Black sneakers','bottom:longshorts':'Long shorts','hat:knight':'Knight helmet','top:jersey':'Jersey','hat:cowboy':'Cowboy hat','style:afro':'Afro','acc:scarf':'Scarf','hat:wizard':'Wizard hat','style:sidepart':'Side part','acc:bowtie':'Bow tie','bg:snow':'Snowy hills','top:cape':'Hero cape','face:bandaid':'Band-aid','bg:soccer':'Soccer field','acc:headphones':'Headphones','face:warpaint':'War paint','bg:castle':'Castle','top:jacket':'Jacket','shoes:redsneak':'Red sneakers'},need:'Not enough coins yet',bought:'New prize!',
     t:{bed:'Make the bed',teeth:'Brush teeth',homework:'Do homework',dishes:'Help with dishes',read:'Read 20 minutes',tidy:'Tidy my room'},
     pa:{parent:'Parent area',enterPin:'Enter your PIN',setPin:'Create a 4-digit PIN to protect this area',ok:'OK',pin4:'PIN must be 4 digits',wrong:'Wrong PIN',close:'Close',approvals:'Waiting for approval',nothing:'Nothing waiting',approve:'Approve',reject:'Reject',chores:'Chores',add:'+ Add chore',edit:'Edit',del:'Delete',save:'Save',cancel:'Cancel',name:'Name',coins:'Coins',game:'Game',nogame:'No game',icon:'Icon',req:'Coins are paid only after a parent approves',changePin:'Change PIN',confirmDel:'Delete this chore?',waiting:'Waiting for parent',hint:'Tap a quest when you finish it. A parent will check it.',settings:'Settings',needName:'Please enter a name'}},
-  he:{title:'מסע המשימות',hello:n=>`יום טוב, ${n}! סיימי משימות כדי להרוויח מטבעות.`,tasks:'משימות',me:'אני',nameHint:'לחצי על השם כדי לשנות',gm:{critters:['תפסי את החברים!','לחצי על החברים הקטנים כשהם קופצים. 30 שניות, כל אחד הוא מטבע בונוס!'],simon:['חזרי על השיר!','הסתכלי על הצבעים וחזרי עליהם. כל סיבוב נותן מטבעות בונוס!'],count:['כמה יש?','ספרי ולחצי על המספר הנכון. 40 שניות, כל תשובה היא מטבע בונוס!'],memory:['מצאי את הזוגות!','מצאי את כל הזוגות ב-60 שניות. ככל שמהר יותר, הבונוס גדול יותר!'],bubbles:['פוצצי בועות!','פוצצי כמה שיותר בועות ב-30 שניות. כל אחת היא מטבע בונוס!'],queens:['מלכות הצבעים','שימי 👑 אחת בכל שורה, עמודה וצבע. שתי כתרים לא יכולים לגעת! כל חידה היא 5 מטבעות בונוס.'],tennis:['טניס','לחצי עם המחבט וחזרי כדורים. ניקוד כמו בטניס: 15, 30, 40, גיים!'],bounce:['טרמפולינה','לחצי כשהטבעת זוהרת כדי לקפוץ גבוה יותר, ובשיא לחצי לסלטה!'],silver:['מיון סכו״ם','גררי או לחצי כל כלי למגירה הנכונה. מקום לא נכון פשוט חוזר!'],brush:['צחצוח נוצץ','לחצי או החליקי על הנצנצים שעל השיניים. אי אפשר להפסיד!'],scramble:['ערבוביית מילים','לחצי על האותיות לפי הסדר כדי לאיית את המילה. כל מילה היא 2 מטבעות בונוס!'],slide:['פאזל הזזה','הזיזי את האריחים לפי הסדר, 1 עד 8. כל חידה היא 10 מטבעות בונוס!'],reflex:['תגובה מהירה','לחצי על הצבע של האותיות, לא על המילה! 30 שניות, כל אחד הוא מטבע בונוס!'],birds:['תפסי ציפורים','החליקי את הרשת למעלה ולמטה כדי לתפוס ציפורים ועלים שעפים. 30 שניות, כל אחד הוא מטבע בונוס!'],stars:['תפסי כוכבים!','החליקי את הסל כדי לתפוס כוכבים במשך 30 שניות. כל אחד הוא מטבע בונוס!']},
+  he:{title:'מסע המשימות',hello:n=>`יום טוב, ${n}! סיימי משימות כדי להרוויח מטבעות.`,tasks:'משימות',me:'אני',nameHint:'לחצי על השם כדי לשנות',gm:{critters:['תפסי את החברים!','לחצי על החברים הקטנים כשהם קופצים. 30 שניות, כל אחד הוא מטבע בונוס!'],simon:['חזרי על השיר!','הסתכלי על הצבעים וחזרי עליהם. כל סיבוב נותן מטבעות בונוס!'],count:['כמה יש?','ספרי ולחצי על המספר הנכון. 40 שניות, כל תשובה היא מטבע בונוס!'],memory:['מצאי את הזוגות!','מצאי את כל הזוגות ב-60 שניות. ככל שמהר יותר, הבונוס גדול יותר!'],bubbles:['פוצצי בועות!','פוצצי כמה שיותר בועות ב-30 שניות. כל אחת היא מטבע בונוס!'],queens:['מלכות הצבעים','שימי 👑 אחת בכל שורה, עמודה וצבע. שתי כתרים לא יכולים לגעת! כל חידה היא 5 מטבעות בונוס.'],tennis:['טניס','לחצי עם המחבט וחזרי כדורים. ניקוד כמו בטניס: 15, 30, 40, גיים!'],bounce:['טרמפולינה','לחצי כשהטבעת זוהרת כדי לקפוץ גבוה יותר, ובשיא לחצי לסלטה!'],silver:['מיון סכו״ם','גררי או לחצי כל כלי למגירה הנכונה. מקום לא נכון פשוט חוזר!'],brush:['צחצוח נוצץ','החליקי הלוך ושוב על כל כתם עד שהוא נעלם. שן נקייה נוצצת. אי אפשר להפסיד!'],scramble:['ערבוביית מילים','לחצי על האותיות לפי הסדר כדי לאיית את המילה. כל מילה היא 2 מטבעות בונוס!'],slide:['פאזל הזזה','הזיזי את האריחים לפי הסדר, 1 עד 8. כל חידה היא 10 מטבעות בונוס!'],reflex:['תגובה מהירה','לחצי על הצבע של האותיות, לא על המילה! 30 שניות, כל אחד הוא מטבע בונוס!'],birds:['תפסי ציפורים','החליקי את הרשת למעלה ולמטה כדי לתפוס ציפורים ועלים שעפים. 30 שניות, כל אחד הוא מטבע בונוס!'],stars:['תפסי כוכבים!','החליקי את הסל כדי לתפוס כוכבים במשך 30 שניות. כל אחד הוא מטבע בונוס!']},
     pr:{title:'חיבור המכשיר',msg:'בקשי מהורה להציג את קוד ה-QR באפליקציית ההורים, וסרקי אותו במצלמה. אפשר גם להדביק כאן את הקוד.',code:'הדבקת קוד',go:'התחברי',bad:'הקוד לא עבד. בקשי מהורה קוד חדש.',err:'משהו השתבש. בדקי את האינטרנט ונסי שוב.',appr:n=>'אושר! +'+n+' מטבעות',retry:'נסי שוב'},
     pz:{title:'פרסים',hello:'הוציאי מטבעות על פרסים אמיתיים!',empty:'אין פרסים עדיין. בקשי מהורה להוסיף.',wait:'ממתין להורה',got:'התקבל!',ask:n=>'לקבל את הפרס תמורת '+n+' מטבעות?',weekN:(a,b)=>a+'/'+b+' השבוע',weekDone:'הושלם השבוע',asked:'נשלח! הורה יבדוק.',need:'אין עדיין מספיק מטבעות',shop:'חנות הדמות',real:'פרסים אמיתיים',none:'אין כאן עדיין כלום. בואי לחנות!',shopHello:'קני מראות חדשים עם המטבעות!'},
     bonus:n=>`בונוס +${n} מטבעות!`,timeup:'נגמר הזמן! כל הכבוד!',nice:'הצלחת!',left:'ש׳',hint:'לחצי על משימה כשסיימת. לחיצה נוספת מבטלת.',gtitle:'מצאי את הזוגות!',gsub:'מצאי את כל הזוגות ב-60 שניות. ככל שמהר יותר, הבונוס גדול יותר!',
@@ -767,81 +767,244 @@ function bounceGame(){
   })();
 }
 function brushGame(){
-  const {cv,W,H,g,pos}=canvasSetup(460);
-  const ROUND=26000, t0=Date.now(), who=S.gender==='boy'?'👦':'👧';
-  let stars=0, spots=[], bits=[], held=false, bx=W/2, by=H*.72, sprite=null;
-  try{
-    const img=new Image();
-    img.onload=()=>{sprite=img};
-    img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(avatar(null,{room:false}));
-  }catch(e){}
-  function teeth(){
-    const n=6, arr=[];
-    for(let i=0;i<n;i++){
-      const a=Math.PI*(0.12+0.76*(i+.5)/n);
-      arr.push({x:W/2+Math.cos(Math.PI-a)*(W*.36), y:H*.58+Math.sin(a)*28});
+  const cv=$('arena'); cv.style.display='block';
+  cv.onpointermove=cv.onpointerdown=cv.onpointerup=cv.onpointercancel=null;
+  const W=cv.width=Math.min(innerWidth-36,420);
+  const N=4, STEP=0.2;
+  const gap=Math.max(6,Math.round(W*0.016));
+  const side=Math.round(W*0.05);
+  const tw=(W-side*2-(N-1)*gap)/N;
+  const th=tw*1.22;
+  const yTop=64;
+  const rowGap=Math.max(32, th*0.38);
+  const yBot=yTop+th+rowGap;
+  const headW=Math.max(78, Math.min(108, tw*1.28));
+  const REACH=Math.min(30, tw*0.36);
+  const STROKE=REACH*1.85;
+  const H=cv.height=Math.ceil(yBot+th+headW*1.9+10);
+  const g=cv.getContext('2d');
+  const pos=e=>{const b=cv.getBoundingClientRect();return{x:(e.clientX-b.left)*W/b.width,y:(e.clientY-b.top)*H/b.height}};
+  const upperAt=[[.32,.20],[.70,.50],[.46,.78]];
+  const lowerAt=[[.32,.80],[.70,.50],[.46,.22]];
+  const kinds=['plaque','food','leaf'];
+  let stars=0, held=false, grabbed=false, armed=false, bx=W/2, by=H*0.84;
+  let foams=[], bits=[], lastSnd=0;
+  const teeth=[];
+  for(let i=0;i<N;i++){
+    const x=side+i*(tw+gap);
+    teeth.push(makeTooth(x,yTop,true,i), makeTooth(x,yBot,false,i));
+  }
+  function makeTooth(x,y,upper,i){
+    const at=upper?upperAt:lowerAt;
+    const spots=at.map((p,k)=>({
+      x:x+tw*p[0], y:y+th*p[1], r:Math.max(8,tw*0.145),
+      p:0, travel:0, kind:kinds[k], rot:(i*1.7+k)*0.9
+    }));
+    return {x,y,w:tw,h:th,upper,spots,done:false,spark:0};
+  }
+  brushGame.seq=(brushGame.seq||0)+1; const mine=brushGame.seq;
+  let watch=setInterval(()=>{if(ended||brushGame.seq!==mine)releasePtrs()},200);
+  function releasePtrs(){if(watch){clearInterval(watch);watch=null}if(brushGame.seq!==mine)return;cv.onpointerdown=cv.onpointermove=cv.onpointerup=cv.onpointercancel=null;cv.style.cursor=''}
+  function scrubSnd(){
+    const now=performance.now();
+    if(now-lastSnd<80)return;
+    lastSnd=now;
+    tone(150+Math.random()*60, ctx().currentTime, .04, 'triangle', .035);
+  }
+  function sparkSnd(){
+    const n=ctx().currentTime;
+    tone(880,n,.08,'sine',.06);
+    tone(1175,n+.06,.12,'sine',.055);
+    tone(1568,n+.12,.16,'triangle',.045);
+  }
+  function finishTooth(th){
+    if(th.done||th.spots.some(s=>s.p<1))return;
+    th.done=true; th.spark=Date.now(); stars+=2; sparkSnd();
+    const cx=th.x+th.w/2, cy=th.y+th.h/2;
+    for(let i=0;i<8;i++) bits.push({x:cx,y:cy,vx:Math.cos(i*.8)*2.4,vy:Math.sin(i*.8)*2.2,l:1});
+  }
+  function scrubTo(x,y){
+    const dx=x-bx, dy=y-by, dist=Math.hypot(dx,dy);
+    if(dist<0.7){bx=x;by=y;return}
+    const n=Math.ceil(dist/5);
+    teeth.forEach(th=>th.spots.forEach(s=>{s._add=0}));
+    for(let i=1;i<=n;i++){
+      const sx=bx+dx*(i/n), sy=by+dy*(i/n), seg=dist/n;
+      teeth.forEach(th=>{
+        if(th.done)return;
+        th.spots.forEach(s=>{
+          if(s.p<1 && Math.hypot(s.x-sx,s.y-sy)<=REACH) s._add+=seg;
+        });
+      });
     }
-    return arr;
+    let ticked=false;
+    teeth.forEach(th=>{
+      const on=x>=th.x-6&&x<=th.x+th.w+6&&y>=th.y-6&&y<=th.y+th.h+6;
+      if(on && foams.length<48 && Math.random()<0.55) foams.push({x:x+(Math.random()-.5)*10,y:y+(Math.random()-.5)*8,r:2+Math.random()*3.2,vx:(Math.random()-.5)*.7,vy:-.25-Math.random()*.45,l:1});
+      th.spots.forEach(s=>{
+        if(s.p>=1)return;
+        s.travel+=Math.min(s._add||0, STROKE);
+        if(s.travel>=STROKE){s.travel=0;s.p=Math.min(1,s.p+STEP);ticked=true}
+      });
+      finishTooth(th);
+    });
+    if(ticked) scrubSnd();
+    bx=x; by=y;
   }
-  function spawn(){
-    if(spots.length>=5)return;
-    const th=teeth()[Math.floor(Math.random()*6)];
-    spots.push({x:th.x+(Math.random()-.5)*20, y:th.y+8+(Math.random()-.5)*14, born:Date.now()});
+  cv.style.cursor='none';
+  cv.onpointerdown=e=>{
+    if(ended||armed)return;
+    held=true; grabbed=true;
+    try{cv.setPointerCapture(e.pointerId)}catch(err){}
+    const p=pos(e); bx=p.x; by=p.y;
+  };
+  cv.onpointermove=e=>{if(!held||ended||armed)return; const p=pos(e); scrubTo(p.x,p.y)};
+  cv.onpointerup=cv.onpointercancel=()=>{held=false};
+  function rr(x,y,w,h,r){const R=Math.max(0,Math.min(r,w/2,h/2));g.beginPath();g.moveTo(x+R,y);g.arcTo(x+w,y,x+w,y+h,R);g.arcTo(x+w,y+h,x,y+h,R);g.arcTo(x,y+h,x,y,R);g.arcTo(x,y,x+w,y,R);g.closePath()}
+  function traceTooth(th){
+    const {x,y,w,h,upper}=th, r=Math.min(w*0.46,h*0.4);
+    g.beginPath();
+    if(upper){
+      g.moveTo(x,y); g.lineTo(x+w,y); g.lineTo(x+w,y+h-r);
+      g.quadraticCurveTo(x+w,y+h,x+w-r,y+h); g.lineTo(x+r,y+h); g.quadraticCurveTo(x,y+h,x,y+h-r);
+    }else{
+      g.moveTo(x,y+h); g.lineTo(x+w,y+h); g.lineTo(x+w,y+r);
+      g.quadraticCurveTo(x+w,y,x+w-r,y); g.lineTo(x+r,y); g.quadraticCurveTo(x,y,x,y+r);
+    }
+    g.closePath();
   }
-  function cleanAt(x,y){
-    let hit=false;
-    for(let i=spots.length-1;i>=0;i--){
-      const s=spots[i];
-      if(Math.hypot(s.x-x,s.y-y)<34){
-        spots.splice(i,1); stars++; hit=true;
-        for(let k=0;k<6;k++)bits.push({x:s.x,y:s.y,vx:(Math.random()-.5)*3.2,vy:-1.2-Math.random()*2.4,l:1});
+  function starPath(x,y,r,rot){
+    g.beginPath();
+    for(let i=0;i<8;i++){const a=rot+i*Math.PI/4, rr=i%2?r*.42:r; i?g.lineTo(x+Math.cos(a)*rr,y+Math.sin(a)*rr):g.moveTo(x+Math.cos(a)*rr,y+Math.sin(a)*rr)}
+    g.closePath();
+  }
+  function drawSpot(s){
+    if(s.p>=1)return;
+    const fade=1-s.p;
+    g.save(); g.translate(s.x,s.y); g.rotate(s.rot); g.scale(0.72+0.28*fade,0.72+0.28*fade); g.globalAlpha=0.2+0.8*fade;
+    if(s.kind==='plaque'){
+      g.fillStyle='#e3c03a'; g.beginPath(); g.ellipse(0,0,s.r,s.r*.72,0,0,7); g.fill();
+      g.fillStyle='#f2dc6a'; g.beginPath(); g.ellipse(-s.r*.2,-s.r*.12,s.r*.48,s.r*.3,0,0,7); g.fill();
+    }else if(s.kind==='food'){
+      g.fillStyle='#d2612c'; g.beginPath(); g.ellipse(0,0,s.r*.78,s.r*.52,.5,0,7); g.fill();
+      g.fillStyle='#a3441c'; g.beginPath(); g.arc(s.r*.15,s.r*.08,s.r*.22,0,7); g.fill();
+    }else{
+      g.fillStyle='#6aaa34'; g.beginPath(); g.ellipse(0,0,s.r*.7,s.r*.48,-.4,0,7); g.fill();
+      g.fillStyle='#4e8a24'; g.beginPath(); g.ellipse(s.r*.12,0,s.r*.22,s.r*.16,0,0,7); g.fill();
+    }
+    g.restore();
+  }
+  function drawBrush(x,y,ang,moving){
+    const u=headW;
+    g.save(); g.translate(x,y); g.rotate(ang);
+    g.shadowColor='rgba(70,40,80,.25)'; g.shadowBlur=12; g.shadowOffsetY=4;
+    rr(-u*.16, u*.58, u*.32, u*1.05, u*.16); g.fillStyle='#ff7eb6'; g.fill();
+    g.shadowBlur=0;
+    g.fillStyle='#ffd0e4'; rr(-u*.09, u*.72, u*.11, u*.7, u*.05); g.fill();
+    g.fillStyle='#5fd8b4'; rr(-u*.16, u*1.28, u*.32, u*.18, u*.09); g.fill();
+    rr(-u*.12, u*.46, u*.24, u*.18, u*.07); g.fillStyle='#8fd8ff'; g.fill();
+    rr(-u*.52, u*.14, u*1.04, u*.38, u*.14); g.fillStyle='#3db7f5'; g.fill();
+    g.fillStyle='#7ad4ff'; rr(-u*.52, u*.14, u*1.04, u*.1, u*.08); g.fill();
+    g.strokeStyle='#f7fbff'; g.lineWidth=Math.max(3, u*.055); g.lineCap='round';
+    const bend=moving?Math.sin(Date.now()/40)*u*.08:0;
+    for(let i=-4;i<=4;i++){
+      g.beginPath();
+      g.moveTo(i*u*.105, u*.16);
+      g.quadraticCurveTo(i*u*.105+bend*.35, u*.08, i*u*.105+bend, 0);
+      g.stroke();
+    }
+    g.globalAlpha=.95; g.fillStyle='#fff'; g.beginPath(); g.ellipse(bend, u*.05, u*.22, u*.1, 0, 0, 7); g.fill();
+    g.restore();
+  }
+  function draw(now){
+    const bg=g.createLinearGradient(0,0,0,H); bg.addColorStop(0,'#e7f7ff'); bg.addColorStop(1,'#ffe4f2');
+    g.fillStyle=bg; g.fillRect(0,0,W,H);
+    const mx=6, my=yTop-16, mw=W-12, mh=(yBot+th+10)-my, mouthCy=(yTop+th+yBot)/2;
+    g.fillStyle='#ff6b96'; rr(mx,my,mw,mh,40); g.fill();
+    g.fillStyle='#9a3154'; rr(mx+12,my+12,mw-24,mh-22,32); g.fill();
+    g.fillStyle='#ff93b3'; g.beginPath(); g.ellipse(W/2, mouthCy, tw*1.25, rowGap*.36, 0, 0, 7); g.fill();
+    g.fillStyle='#ffb7cc';
+    rr(side-2, yTop-8, N*tw+(N-1)*gap+4, 18, 8); g.fill();
+    rr(side-2, yBot+th-10, N*tw+(N-1)*gap+4, 18, 8); g.fill();
+    const ey=24, ex=W*.34;
+    [0,1].forEach(i=>{
+      const x=ex+i*W*.32;
+      g.fillStyle='#fff'; g.beginPath(); g.ellipse(x,ey,15,16,0,0,7); g.fill();
+      g.strokeStyle='#3a2a5c'; g.lineWidth=2; g.stroke();
+      const look=!grabbed?Math.sin(now/480)*2:Math.max(-5,Math.min(5,(bx-x)/45));
+      g.fillStyle='#3a2a5c'; g.beginPath(); g.arc(x+look,ey+2,6,0,7); g.fill();
+      g.fillStyle='#fff'; g.beginPath(); g.arc(x+look-2,ey,2,0,7); g.fill();
+    });
+    teeth.forEach(th=>{
+      const clean=th.spots.reduce((a,s)=>a+s.p,0)/th.spots.length;
+      g.save(); traceTooth(th);
+      const grd=g.createLinearGradient(th.x,th.y,th.x,th.y+th.h);
+      grd.addColorStop(0, th.done?'#ffffff':'#fff8ea');
+      grd.addColorStop(1, th.done?'#eef8ff':'#fff1d2');
+      g.fillStyle=grd; g.fill();
+      g.clip();
+      g.globalAlpha=.55; g.fillStyle='#fff';
+      g.beginPath(); g.ellipse(th.x+th.w*.38, th.y+(th.upper?th.h*.22:th.h*.7), th.w*.16, th.h*.1, -.4, 0, 7); g.fill();
+      g.globalAlpha=1;
+      th.spots.forEach(drawSpot);
+      if(clean>0 && clean<1){
+        g.globalAlpha=clean*.35; g.fillStyle='#fff';
+        th.spots.forEach(s=>{g.beginPath(); g.arc(s.x,s.y,s.r*(0.4+clean),0,7); g.fill()});
+        g.globalAlpha=1;
       }
-    }
-    if(hit)tone(SC[stars%6]*1.5,ctx().currentTime,.07,'sine',.07);
-  }
-  cv.onpointerdown=e=>{if(ended)return; held=true; const p=pos(e); bx=p.x; by=p.y; cleanAt(p.x,p.y)};
-  cv.onpointermove=e=>{if(!held||ended)return; const p=pos(e); bx=p.x; by=p.y; cleanAt(p.x,p.y)};
-  cv.onpointerup=()=>{held=false};
-  function rr(x,y,w,h,r){g.beginPath();g.moveTo(x+r,y);g.arcTo(x+w,y,x+w,y+h,r);g.arcTo(x+w,y+h,x,y+h,r);g.arcTo(x,y+h,x,y,r);g.arcTo(x,y,x+w,y,r);g.closePath()}
-  function draw(){
-    const bg=g.createLinearGradient(0,0,0,H);bg.addColorStop(0,'#e7f6ff');bg.addColorStop(1,'#ffe6f2');
-    g.fillStyle=bg;g.fillRect(0,0,W,H);
-    const ax=W/2, ay=78, size=86;
-    if(sprite&&sprite.complete&&sprite.naturalWidth)g.drawImage(sprite,ax-size/2,ay-size*.9,size,size*1.15);
-    else{g.font='54px serif';g.textAlign='center';g.textBaseline='middle';g.fillText(who,ax,ay)}
-    g.fillStyle='#ff8fb8';rr(W*.12,H*.5,W*.76,78,36);g.fill();
-    teeth().forEach(th=>{
-      g.fillStyle='#fff';g.strokeStyle='#f3d6e4';g.lineWidth=3;
-      g.beginPath();g.ellipse(th.x,th.y,22,28,0,0,7);g.fill();g.stroke();
-      g.fillStyle='#ffffffcc';g.beginPath();g.ellipse(th.x-6,th.y-8,6,8,0,0,7);g.fill();
+      if(th.spark){
+        const u=Math.max(0,1-(now-th.spark)/900);
+        if(u>0){
+          g.globalAlpha=Math.sin((1-u)*Math.PI)*.9; g.fillStyle='#fff';
+          const sx=th.x+th.w*(1-u);
+          g.beginPath(); g.moveTo(sx,th.y-4); g.lineTo(sx+16,th.y-4); g.lineTo(sx-th.h*.25+16,th.y+th.h+4); g.lineTo(sx-th.h*.25,th.y+th.h+4); g.closePath(); g.fill();
+        }
+      }
+      g.restore();
+      g.save(); traceTooth(th); g.strokeStyle=th.done?'#ffe27a':'#f4d5e2'; g.lineWidth=th.done?4:2; g.stroke(); g.restore();
+      if(th.done){const sx=th.upper?0.72:0.28, sy=th.upper?0.18:0.82; g.fillStyle='#ffe56a'; starPath(th.x+th.w*sx, th.y+th.h*sy, 7, now/380); g.fill()}
+      if(th.spark){
+        const u=(now-th.spark)/900;
+        if(u>0 && u<1){
+          g.save(); g.globalAlpha=1-u; g.fillStyle='#ffe56a';
+          for(let i=0;i<4;i++){
+            const a=-Math.PI/2+i*1.3+u*2, rad=6+u*th.w*.7;
+            starPath(th.x+th.w/2+Math.cos(a)*rad, th.y+th.h*.45+Math.sin(a)*rad*.45, 6, a); g.fill();
+          }
+          g.restore();
+        }
+      }
     });
-    const now=Date.now();
-    spots.forEach(s=>{
-      const age=(now-s.born)/7000, al=age>.82?Math.max(0,1-(age-.82)/.18):1;
-      g.save();g.globalAlpha=al;g.translate(s.x,s.y);g.rotate(now/400);
-      g.fillStyle='#ffe14a';g.beginPath();
-      for(let i=0;i<8;i++){const a=i*Math.PI/4, rad=i%2?7:16;g.lineTo(Math.cos(a)*rad,Math.sin(a)*rad)}
-      g.closePath();g.fill();g.restore();
-    });
-    if(held){
-      g.strokeStyle='#7ec8ff';g.lineWidth=8;g.lineCap='round';
-      g.beginPath();g.moveTo(bx-6,by+18);g.lineTo(bx+10,by-16);g.stroke();
-      g.fillStyle='#fff';g.beginPath();g.ellipse(bx+12,by-20,12,7,-.6,0,7);g.fill();
+    const tipX=grabbed?bx:W*0.56+Math.sin(now/160)*Math.min(40,tw*.5);
+    const tipY=grabbed?by:yBot+th+headW*.02;
+    const ang=!grabbed?0.42:(H-tipY<headW*1.15?(tipX<W*.5?Math.PI-.5:-(Math.PI-.5)):(tipX<W*.55?.52:-.52));
+    drawBrush(tipX,tipY,ang,held||!grabbed);
+    foams.forEach(p=>{g.globalAlpha=Math.max(p.l,0)*.85; g.fillStyle='#fff'; g.beginPath(); g.arc(p.x,p.y,p.r,0,7); g.fill()});
+    g.globalAlpha=1;
+    bits.forEach(p=>{g.globalAlpha=Math.max(p.l,0); g.fillStyle='#ffe56a'; starPath(p.x,p.y,4+p.l*3,p.l*3); g.fill()});
+    g.globalAlpha=1;
+    if(armed){
+      g.save(); g.globalAlpha=.95; g.fillStyle='#fff';
+      g.font='bold 28px system-ui,Segoe UI,Roboto,Arial,"Noto Sans Hebrew",sans-serif';
+      g.textAlign='center'; g.textBaseline='middle';
+      g.fillText('✨', W/2, mouthCy);
+      g.restore();
     }
-    bits.forEach(p=>{g.globalAlpha=Math.max(p.l,0);g.fillStyle='#fff3a0';g.beginPath();g.arc(p.x,p.y,3,0,7);g.fill();g.globalAlpha=1});
   }
-  spawn();spawn();
   (function loop(){
-    if(ended)return;
+    if(ended){releasePtrs();return}
     const now=Date.now();
-    const sec=Math.max(0,Math.ceil((ROUND-(now-t0))/1000));
-    $('gprog').textContent='⭐ '+stars+'   ⏱ '+sec+L().left;
-    if(now-t0>=ROUND){cv.onpointerdown=cv.onpointermove=cv.onpointerup=null;winGame(Math.min(BONUS_CAP,stars),true);return}
-    spots=spots.filter(s=>now-s.born<7000);
-    if(spots.length<4&&Math.random()<.045)spawn();
-    bits.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.l-=.04});bits=bits.filter(p=>p.l>0);
-    draw();
-    raf=requestAnimationFrame(loop);
+    const n=teeth.filter(t=>t.done).length;
+    $('gprog').textContent='✨ '+n+' / '+teeth.length;
+    foams.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.l-=.035}); foams=foams.filter(p=>p.l>0);
+    bits.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.04;p.l-=.02}); bits=bits.filter(p=>p.l>0);
+    if(n===teeth.length && !armed){
+      armed=true;
+      for(let i=0;i<18;i++) bits.push({x:W/2,y:H*.42,vx:(Math.random()-.5)*5,vy:(Math.random()-.5)*5,l:1});
+      later(()=>{ if(ended)return; releasePtrs(); winGame(Math.min(BONUS_CAP, stars), false); }, 720);
+    }
+    draw(now);
+    if(!ended) raf=requestAnimationFrame(loop);
   })();
 }
 function scrambleGame(){
